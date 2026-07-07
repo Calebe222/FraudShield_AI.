@@ -1,4 +1,3 @@
-%%writefile README.md
 # 🛡️ FraudShield AI 2.0 — Plataforma de Detecção de Fraudes Financeiras
 
 > **Machine Learning + XAI (Explicabilidade) + Analytics de Risco** > Pipeline ponta a ponta focado na identificação e mitigação de fraudes em transações de cartões de crédito.
